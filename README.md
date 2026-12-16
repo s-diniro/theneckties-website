@@ -9,8 +9,8 @@ Static one-page site (Home/About, Shows, Gallery, Contact) for GitHub Pages.
 - **About text / members:** edit `index.html` directly.
 
 ## Publishing on GitHub Pages
-1. Create a **public** repo on GitHub and upload the contents of this folder (not the folder itself) to the repo root.
-2. Repo → **Settings → Pages** → Source: *Deploy from a branch*, Branch: `main`, folder `/ (root)`.
+1. Repo → **Settings → Pages** → Source: *Deploy from a branch*, Branch: `main`, folder `/ (root)`.
+2. Site gets published to: https://s-diniro.github.io/theneckties-website/
 3. Custom domain: the `CNAME` file already says `www.theneckties.ca`. At your domain registrar, add:
    - `CNAME` record: `www` → `<your-github-username>.github.io`
    - `A` records for the bare domain (`@`): `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
