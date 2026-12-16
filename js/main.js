@@ -112,14 +112,11 @@ const EMAIL_CODE = "=02bj5CbpFWbnBke0F2am9GZuFmQ";
   const items = [...document.querySelectorAll(".gallery-grid a")];
   if (dlg && typeof dlg.showModal === "function" && items.length) {
     const img = dlg.querySelector(".lb-img");
-    const cap = dlg.querySelector(".lb-caption");
     let i = 0;
     const show = (n) => {
       i = (n + items.length) % items.length;
-      const thumb = items[i].querySelector("img");
       img.src = items[i].getAttribute("href");
-      img.alt = thumb.alt;
-      cap.textContent = `${thumb.alt}  (${i + 1} / ${items.length})`;
+      img.alt = items[i].querySelector("img").alt;   // screen readers only
     };
     items.forEach((a, n) => a.addEventListener("click", (e) => {
       e.preventDefault(); show(n); dlg.showModal(); document.body.style.overflow = "hidden";
