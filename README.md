@@ -23,9 +23,10 @@ Static one-page site (Home/About, Shows, Gallery, Contact) for GitHub Pages.
 1. Check the **Files changed** tab to confirm only what you expect is there.
 2. **Conversation** tab → **Squash and merge** → **Confirm**.
 3. Watch the **Actions** tab for a green check on *pages build and deployment* (1–2 min).
-4. Reload the site (Cmd+Shift+R on Mac, pull down on iPhone) and check the change.
+4. Go to https://s-diniro.github.io/theneckties-website/ or reload it, if it's already open (Cmd+Shift+R on Mac, pull down on iPhone)
+5. Check that the changes are visible and look OK.
 
-## Publishing on GitHub Pages
+## Background info how publishing on GitHub Pages works (this one-time setup is done already)
 1. Create a **public** repo on GitHub and upload the contents of this folder (not the folder itself) to the repo root.
 2. Repo → **Settings → Pages** → Source: *Deploy from a branch*, Branch: `main`, folder `/ (root)`.
 3. Custom domain: the `CNAME` file already says `www.theneckties.ca`. At your domain registrar, add:
